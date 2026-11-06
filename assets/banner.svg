@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+  <title id="title">Aayush Mishra — Software Engineering and Intelligent Systems</title>
+  <desc id="desc">Dark technical banner with abstract circuit traces, connected nodes, and a subtle data grid.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#07111f"/>
+      <stop offset="1" stop-color="#101b2b"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#31d7c4" stop-opacity=".9"/>
+      <stop offset="1" stop-color="#6d8cff" stop-opacity=".7"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#8fa7c7" stroke-opacity=".07" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="300" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="300" rx="18" fill="url(#grid)"/>
+  <g fill="none" stroke="url(#glow)" stroke-width="2" opacity=".72">
+    <path d="M740 0v54h76v42h86v-34h82v68h76v-42h140"/>
+    <path d="M825 300v-58h62v-42h110v30h70v-68h133"/>
+    <path d="M1010 0v40h-44v38h-85v31h-64"/>
+    <path d="M1200 216h-66v-40h-55v-38h-76"/>
+    <path d="M764 178h74v-32h64"/>
+  </g>
+  <g fill="#07111f" stroke="#43dcca" stroke-width="2">
+    <circle cx="740" cy="54" r="5"/><circle cx="902" cy="96" r="5"/><circle cx="1060" cy="68" r="5"/>
+    <circle cx="887" cy="200" r="5"/><circle cx="1067" cy="230" r="5"/><circle cx="1010" cy="40" r="5"/>
+    <circle cx="764" cy="178" r="5"/><circle cx="1003" cy="138" r="5"/>
+  </g>
+  <circle cx="1010" cy="138" r="34" fill="#31d7c4" opacity=".08"/>
+  <circle cx="1010" cy="138" r="22" fill="none" stroke="#31d7c4" stroke-opacity=".5"/>
+  <text x="76" y="132" fill="#f4f8ff" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="38" font-weight="700" letter-spacing=".3">SOFTWARE · AI · INTELLIGENT SYSTEMS</text>
+  <text x="78" y="174" fill="#a8bad2" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="18" letter-spacing="2.2">BUILDING USEFUL PRODUCTS FROM DATA TO DEPLOYMENT</text>
+  <rect x="78" y="207" width="72" height="3" rx="1.5" fill="url(#glow)"/>
+</svg>
