@@ -103,7 +103,7 @@ Work with clients to gather requirements and deliver software from planning thro
 - **Working Committee Head**, Duality (Gaming Society).
 - Helped organize **Hackathon 2.0** and **Verge**; served on the **Comicon 2024** management team.
 - Participated in the **ACMA 59th Intelligence Awards & 10th Technology Summit 2025**.
-- National-level participation in wrestling, boxing, and taekwondo.
+- District-level participation in wrestling, boxing, and taekwondo.
 
 ## GitHub activity
 
