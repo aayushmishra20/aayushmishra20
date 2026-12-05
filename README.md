@@ -18,7 +18,7 @@ I build practical software products across full-stack and backend engineering, a
 |---|---|
 | Education | B.Tech, Computer Science Engineering · SRM University, Delhi-NCR · Expected 2027 |
 | CGPA | 7.6/10 |
-| Current role | Director & Technology Product Builder, NGAT Innovations Pvt. Ltd. |
+| Current role | Founder & Technology Product Builder, NGAT Innovations Pvt. Ltd. |
 | Focus | Software engineering, full-stack/backend development, applied AI, IoT, and research |
 
 ## Experience
