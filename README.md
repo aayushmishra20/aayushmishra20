@@ -105,11 +105,11 @@ Work with clients to gather requirements and deliver software from planning thro
 
 ## GitHub activity
 
-These public profile cards are decorative snapshots from an external service and may be unavailable or delayed. They are not authoritative metrics.
+The cards below are served by the community-maintained GitHub Stats Extended endpoint, a compatible alternative to the paused public endpoint previously used here.
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=aayushmishra20&show_icons=true&hide_border=true&theme=transparent" alt="GitHub profile statistics for aayushmishra20" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=aayushmishra20&layout=compact&hide_border=true&theme=transparent" alt="Most used languages on public GitHub repositories" height="165" />
+  <img src="https://github-stats-extended.vercel.app/api?username=aayushmishra20&show_icons=true&hide_border=true&theme=transparent" alt="GitHub profile statistics for aayushmishra20" height="165" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=aayushmishra20&layout=compact&hide_border=true&theme=transparent" alt="Most used languages on public GitHub repositories" height="165" />
 </div>
 
 ## Contact
