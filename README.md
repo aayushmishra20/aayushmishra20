@@ -151,7 +151,7 @@ Work with clients to gather requirements and deliver software from planning thro
 The contribution calendar below is generated automatically from GitHub activity.
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/aayushmishra20/aayushmishra20/main/profile-3d-contrib/profile-green-animate.svg" alt="Animated 3D GitHub contribution calendar" width="100%" />
+  <img src="https://raw.githubusercontent.com/aayushmishra20/aayushmishra20/main/profile-3d-contrib/profile-night-view.svg" alt="Animated 3D GitHub contribution calendar" width="100%" />
 </div>
 
 ## Contribution snake
