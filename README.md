@@ -57,8 +57,6 @@ Work with clients to gather requirements and deliver software from planning thro
 - **VoiceInk** — Multilingual speech-to-text.
 </details>
 
-> Project repository and demo links can be added when their exact public URLs are available.
-
 ## Technical toolkit
 
 **Languages**  
