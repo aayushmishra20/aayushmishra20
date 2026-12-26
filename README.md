@@ -151,7 +151,7 @@ Work with clients to gather requirements and deliver software from planning thro
 The contribution calendar below is generated automatically from GitHub activity.
 
 <div align="center">
-  <img src="./profile-3d-contrib/profile-green-animate.svg" alt="Animated 3D GitHub contribution calendar" width="100%" />
+  <img src="https://raw.githubusercontent.com/aayushmishra20/aayushmishra20/main/profile-3d-contrib/profile-green-animate.svg" alt="Animated 3D GitHub contribution calendar" width="100%" />
 </div>
 
 ## Contribution snake
@@ -159,9 +159,9 @@ The contribution calendar below is generated automatically from GitHub activity.
 An animated view of the contribution calendar, refreshed daily by GitHub Actions.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./dist/github-snake.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./dist/github-snake-light.svg" />
-  <img alt="Animated snake moving through the GitHub contribution calendar" src="./dist/github-snake.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/aayushmishra20/aayushmishra20/output/github-snake.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/aayushmishra20/aayushmishra20/output/github-snake-light.svg" />
+  <img alt="Animated snake moving through the GitHub contribution calendar" src="https://raw.githubusercontent.com/aayushmishra20/aayushmishra20/output/github-snake.svg" width="100%" />
 </picture>
 
 
