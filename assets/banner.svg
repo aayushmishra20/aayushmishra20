@@ -1,36 +1,44 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
-  <title id="title">Aayush Mishra — Software Engineering and Intelligent Systems</title>
-  <desc id="desc">Dark technical banner with abstract circuit traces, connected nodes, and a subtle data grid.</desc>
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#07111f"/>
-      <stop offset="1" stop-color="#101b2b"/>
-    </linearGradient>
-    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#31d7c4" stop-opacity=".9"/>
-      <stop offset="1" stop-color="#6d8cff" stop-opacity=".7"/>
-    </linearGradient>
-    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
-      <path d="M32 0H0V32" fill="none" stroke="#8fa7c7" stroke-opacity=".07" stroke-width="1"/>
-    </pattern>
-  </defs>
-  <rect width="1200" height="300" rx="18" fill="url(#bg)"/>
-  <rect width="1200" height="300" rx="18" fill="url(#grid)"/>
-  <g fill="none" stroke="url(#glow)" stroke-width="2" opacity=".72">
-    <path d="M740 0v54h76v42h86v-34h82v68h76v-42h140"/>
-    <path d="M825 300v-58h62v-42h110v30h70v-68h133"/>
-    <path d="M1010 0v40h-44v38h-85v31h-64"/>
-    <path d="M1200 216h-66v-40h-55v-38h-76"/>
-    <path d="M764 178h74v-32h64"/>
-  </g>
-  <g fill="#07111f" stroke="#43dcca" stroke-width="2">
-    <circle cx="740" cy="54" r="5"/><circle cx="902" cy="96" r="5"/><circle cx="1060" cy="68" r="5"/>
-    <circle cx="887" cy="200" r="5"/><circle cx="1067" cy="230" r="5"/><circle cx="1010" cy="40" r="5"/>
-    <circle cx="764" cy="178" r="5"/><circle cx="1003" cy="138" r="5"/>
-  </g>
-  <circle cx="1010" cy="138" r="34" fill="#31d7c4" opacity=".08"/>
-  <circle cx="1010" cy="138" r="22" fill="none" stroke="#31d7c4" stroke-opacity=".5"/>
-  <text x="76" y="132" fill="#f4f8ff" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="38" font-weight="700" letter-spacing=".3">SOFTWARE · AI · INTELLIGENT SYSTEMS</text>
-  <text x="78" y="174" fill="#a8bad2" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="18" letter-spacing="2.2">BUILDING USEFUL PRODUCTS FROM DATA TO DEPLOYMENT</text>
-  <rect x="78" y="207" width="72" height="3" rx="1.5" fill="url(#glow)"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+<title id="title">Aayush Mishra — Futuristic Software, AI and Intelligent Systems</title>
+<desc id="desc">A dark futuristic 3D-inspired technology scene with a luminous glass sphere, orbital paths, circuit traces and connected nodes.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#050914"/><stop offset=".55" stop-color="#0a1530"/><stop offset="1" stop-color="#10102b"/></linearGradient>
+  <radialGradient id="orb" cx="32%" cy="24%" r="78%"><stop stop-color="#a5f3fc" stop-opacity=".95"/><stop offset=".18" stop-color="#38bdf8" stop-opacity=".75"/><stop offset=".52" stop-color="#6366f1" stop-opacity=".45"/><stop offset="1" stop-color="#111827" stop-opacity=".08"/></radialGradient>
+  <linearGradient id="ring" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#67e8f9"/><stop offset=".48" stop-color="#818cf8"/><stop offset="1" stop-color="#c084fc"/></linearGradient>
+  <linearGradient id="text" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#f8fafc"/><stop offset="1" stop-color="#bfdbfe"/></linearGradient>
+  <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#93c5fd" stroke-opacity=".08"/></pattern>
+  <filter id="glow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <filter id="soft" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="24"/></filter>
+</defs>
+<rect width="1200" height="360" rx="22" fill="url(#bg)"/>
+<rect width="1200" height="360" rx="22" fill="url(#grid)"/>
+<ellipse cx="920" cy="180" rx="205" ry="142" fill="#4f46e5" opacity=".12" filter="url(#soft)"/>
+<g fill="none" stroke="url(#ring)" stroke-width="1.8" opacity=".72">
+  <ellipse cx="920" cy="176" rx="190" ry="70" transform="rotate(-24 920 176)"/>
+  <ellipse cx="920" cy="176" rx="190" ry="70" transform="rotate(38 920 176)"/>
+  <ellipse cx="920" cy="176" rx="150" ry="112" transform="rotate(82 920 176)" opacity=".45"/>
+</g>
+<circle cx="920" cy="176" r="91" fill="url(#orb)" opacity=".92" filter="url(#glow)"/>
+<circle cx="920" cy="176" r="91" fill="none" stroke="#bae6fd" stroke-opacity=".72"/>
+<path d="M863 154c21-42 74-60 116-39M867 208c25 35 74 47 112 23" fill="none" stroke="#e0f2fe" stroke-opacity=".45" stroke-width="3" stroke-linecap="round"/>
+<g fill="#e0f2fe" filter="url(#glow)"><circle cx="788" cy="89" r="4"/><circle cx="1080" cy="106" r="4"/><circle cx="1047" cy="279" r="4"/><circle cx="766" cy="247" r="3"/><circle cx="990" cy="40" r="3"/></g>
+<g fill="none" stroke="#60a5fa" stroke-width="1.5" opacity=".6">
+ <path d="M700 0v65h48v30h-27v42h-55"/><path d="M1200 70h-70v34h-34v39h-28"/>
+ <path d="M1200 302h-85v-36h-44v-26h-35"/><path d="M700 360v-62h56v-34h44"/>
+ <path d="M620 215h75v-30h42v-26h40"/>
+</g>
+<g fill="#0b1225" stroke="#67e8f9" stroke-width="2"><circle cx="748" cy="95" r="5"/><circle cx="1096" cy="143" r="5"/><circle cx="1071" cy="240" r="5"/><circle cx="800" cy="264" r="5"/><circle cx="777" cy="159" r="5"/></g>
+<g font-family="Inter,Segoe UI,Arial,sans-serif">
+ <text x="78" y="119" fill="url(#text)" font-size="43" font-weight="750" letter-spacing="-.8">AAYUSH MISHRA</text>
+ <text x="80" y="161" fill="#a5b4fc" font-size="18" font-weight="650" letter-spacing="3">SOFTWARE ENGINEERING  /  APPLIED AI  /  IoT</text>
+ <text x="80" y="204" fill="#a8b8d5" font-size="17">Building practical products across code, data and connected systems.</text>
+ <g transform="translate(80 244)">
+  <rect width="138" height="34" rx="17" fill="#0e7490" fill-opacity=".2" stroke="#22d3ee" stroke-opacity=".55"/>
+  <text x="69" y="22" text-anchor="middle" fill="#a5f3fc" font-size="12" font-weight="650" letter-spacing="1">FULL-STACK</text>
+  <rect x="150" width="112" height="34" rx="17" fill="#4f46e5" fill-opacity=".2" stroke="#818cf8" stroke-opacity=".6"/>
+  <text x="206" y="22" text-anchor="middle" fill="#c7d2fe" font-size="12" font-weight="650" letter-spacing="1">AI / ML</text>
+  <rect x="274" width="92" height="34" rx="17" fill="#7e22ce" fill-opacity=".2" stroke="#c084fc" stroke-opacity=".6"/>
+  <text x="320" y="22" text-anchor="middle" fill="#e9d5ff" font-size="12" font-weight="650" letter-spacing="1">IoT</text>
+ </g>
+</g>
 </svg>
