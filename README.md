@@ -67,6 +67,14 @@ Work with clients to gather requirements and deliver software from planning thro
 <sub>Selected public repositories are linked above. Client systems and projects without public source code are described without exposing private implementation details.</sub>
 
 <details>
+<summary><strong>Product and enterprise systems</strong></summary>
+
+- **Visitor Management System (VMS)** — QR/RFID check-in, visitor photo verification, approval routing, role-based access control, and SMTP notifications.
+- **Invoice Management System** — MERN application with Python and custom-trained OCR for invoice extraction, validation, and multi-user workflows.
+- **DataVIO** — Ingests Excel, CSV, and JSON; infers schemas; validates and transforms data; and generates APIs.
+</details>
+
+<details>
 <summary><strong>Applied AI, IoT, and intelligent systems</strong></summary>
 
 - **AgriNUE-IntelliFarm** — Precision agriculture using sensors, weather data, and ML-based nutrient recommendations; architecture designed around 25 nodes and more than 23,000 readings.
